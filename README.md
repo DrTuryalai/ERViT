@@ -15,4 +15,4 @@ Audio-Visual Emotion Challenge 2014 (AVEC2014) dataset is a public dataset, whic
 # Citing This Work
 If you find this repository useful, please consider citing our paper:
 
-Khan MT, Shafait F, "ERViT: Efficient Residual Vision Transformer with Attention-Guided Dual-Level Feature Fusion for Facial Depression Recognition.” Big Data Research.
+Khan MT, Shafait F, "ERViT: Efficient Residual Vision Transformer with Attention-Guided Dual-Level Feature Fusion for Facial Depression Recognition.”
